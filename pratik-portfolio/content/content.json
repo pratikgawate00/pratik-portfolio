@@ -1,0 +1,410 @@
+{
+  "updatedAt": "2026-12-27T17:35:00.000Z",
+  "profile": {
+    "name": "Pratik Gawate",
+    "role": "Electronics and Computer Engineering Student · IoT and Embedded Systems",
+    "status": "Open to internships and collaborations",
+    "education": "MIT ADT University, Pune — B.Tech Electronics and Computer Engineering, 2024–2028",
+    "cgpa": "",
+    "location": "Pune, Maharashtra, India",
+    "email": "pratikgawate941@gmail.com",
+    "phone": "+91 74981 20024",
+    "github": "https://github.com/pratikgawate00",
+    "linkedin": "https://www.linkedin.com/in/pratik-gawate-333113330",
+    "resume": "/resume.pdf",
+    "glance": "Hands-on electronics and embedded engineer: circuit design, PCB layout in Altium Designer, C/C++ firmware for Arduino and ESP32, and IoT systems with sensors, MQTT and Blynk. Led a national award-winning IoT project.",
+    "summary": "Electronics and Computer Engineering student at MIT ADT University, Pune, focused on embedded systems and IoT. I like taking a project end to end: circuit design and PCB layout in Altium Designer, firmware in C and C++, sensor integration, and bench testing until the numbers hold up.\n\nMost recently I built the hardware and control loop for an auto-aiming lamp prototype at Privacytech, and I now work as an AI Agent Development Intern at SOiTA. My underground cable fault locator won Most Popular Project at the AIoT Design Challenge 2026.",
+    "photo": "",
+    "cover": "",
+    "coverStyle": "waves"
+  },
+  "stats": [
+    {
+      "value": "300+",
+      "label": "public votes for my cable fault locator"
+    },
+    {
+      "value": "Top 50",
+      "label": "nationwide, AIoT Design Challenge 2026"
+    },
+    {
+      "value": "33 ms",
+      "label": "fastest bumper deployment in testing"
+    },
+    {
+      "value": "3",
+      "label": "research papers published or presented"
+    }
+  ],
+  "experience": [
+    {
+      "role": "AI Agent Development Intern",
+      "org": "SOiTA",
+      "place": "Bengaluru, remote",
+      "start": "Dec 2026",
+      "end": "Present",
+      "summary": "Working on AI agents and product features for business clients.",
+      "points": [],
+      "tech": [
+        "TypeScript",
+        "Next.js",
+        "React Native",
+        "AI agents",
+        "LLM APIs",
+        "Git"
+      ],
+      "badge": ""
+    },
+    {
+      "role": "Campus Ambassador",
+      "org": "EFY Group",
+      "place": "",
+      "start": "Nov 2026",
+      "end": "Present",
+      "summary": "",
+      "points": [],
+      "tech": [],
+      "badge": ""
+    },
+    {
+      "role": "Electronics Engineering Intern",
+      "org": "Privacytech Software OPC Pvt. Ltd.",
+      "place": "Remote, part-time",
+      "start": "Oct 2026",
+      "end": "Nov 2026",
+      "summary": "Built the hardware and control loop for an auto-aiming lamp proof of concept.",
+      "points": [
+        "Built and assembled a two-axis motorized pan-tilt mechanism, including motor and encoder wiring and 3D-printed mounts.",
+        "Designed and debugged the motor driver and LED driver circuits, power wiring and soldered connections.",
+        "Wrote the Arduino control firmware and a Python tracker using OpenCV on a laptop for closed-loop aiming, with serial control and CSV test logging.",
+        "Ran hardware tests, measured performance, fixed faults and documented the work."
+      ],
+      "tech": [
+        "Arduino",
+        "OpenCV",
+        "Python",
+        "Embedded systems",
+        "Circuit design",
+        "Soldering",
+        "Debugging"
+      ],
+      "badge": ""
+    },
+    {
+      "role": "Internet of Things Intern",
+      "org": "ElevanceSkills",
+      "place": "",
+      "start": "",
+      "end": "",
+      "summary": "",
+      "points": [],
+      "tech": [],
+      "badge": ""
+    },
+    {
+      "role": "Event Organizer, “Just Shop It”",
+      "org": "MIT ADT Persona Fest 2026",
+      "place": "MIT ADT University, Pune",
+      "start": "2026",
+      "end": "",
+      "summary": "Organized the “Just Shop It” event at the university’s annual fest and received a Certificate of Merit.",
+      "points": [],
+      "tech": [],
+      "badge": "Certificate of Merit"
+    },
+    {
+      "role": "B.Tech, Electronics and Computer Engineering",
+      "org": "MIT ADT University",
+      "place": "Pune",
+      "start": "2024",
+      "end": "2028",
+      "summary": "",
+      "points": [],
+      "tech": [],
+      "badge": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Smart Underground Cable Fault Detection and Mapping System",
+      "category": "IoT",
+      "highlight": "IoT · Most Popular Project 2026",
+      "date": "Nov 2026",
+      "role": "Team leader, team of five",
+      "summary": "A fault locator for three-phase underground cable. It finds which line (R, Y or B) has an open or short fault and estimates how far along the line it is, using an Arduino Uno and Ohm’s law.",
+      "points": [
+        "Relays driven through a **ULN2003** connect one line at a time to a **1 kΩ voltage divider**. The **ADC reading on A0** rises with the cable resistance up to the fault.",
+        "Status for all three lines shows on a **16×2 LCD**, with a **Blynk dashboard** and phone alerts for new faults.",
+        "Selected in the **Top 50 nationwide**, then won **Most Popular Project** by public vote with 300+ votes. Published on Electronics For You."
+      ],
+      "tagline": "Fault locator for 3-phase underground cables",
+      "tech": [
+        "Arduino Uno",
+        "SPDT relays",
+        "ULN2003",
+        "16×2 LCD",
+        "Blynk",
+        "Proteus"
+      ],
+      "links": [
+        {
+          "label": "EFY article",
+          "url": "https://www.electronicsforu.com/electronics-projects/smart-underground-cable-fault-detection-and-mapping-system"
+        }
+      ],
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Jarvis: Voice AI Assistant for Windows",
+      "category": "AI",
+      "highlight": "AI · Desktop voice assistant",
+      "date": "Dec 2026",
+      "role": "Personal project",
+      "summary": "A voice assistant for my Windows laptop. It opens apps, controls the PC and answers questions in a deep, movie-style voice, while a 3D particle interface reacts to every word.",
+      "points": [
+        "Say **“Hey Jarvis”** and talk. The wake word and speech-to-text run **offline on the laptop** with openWakeWord and faster-whisper, so audio never leaves the PC.",
+        "**Gemini function calling** drives **32 skills**: apps, volume, media, files, notes, reminders and web search. Short commands skip the AI for speed, and it switches Gemini models by itself when one is overloaded.",
+        "A **14,000-particle 3D interface** in three.js runs on the GPU in a click-through overlay, and a **DSP voice chain** (pitch shift, EQ, reverb, true-peak limiter) gives it the heavy cinematic voice.",
+        "Backed by **116 automated tests**, plus a built-in checker that tests the mic, speech, voice and AI one by one."
+      ],
+      "tagline": "Voice AI assistant for the Windows desktop",
+      "tech": [
+        "Python",
+        "PySide6",
+        "three.js",
+        "Gemini API",
+        "faster-whisper",
+        "openWakeWord",
+        "NumPy and SciPy",
+        "edge-tts"
+      ],
+      "links": [],
+      "image": "/jarvis-hud.jpg",
+      "imageAlt": "The Jarvis interface: a glowing sphere of particles in a starfield, with the spoken command and Jarvis's reply below it."
+    },
+    {
+      "title": "Air Powered Pneumatic Bumper Car with Intelligent Braking",
+      "category": "Embedded",
+      "highlight": "Embedded · Published in IJRDET",
+      "date": "Oct 2026",
+      "role": "Team of four",
+      "summary": "A scaled car that slows down as an obstacle gets closer and fires a pneumatic bumper before impact.",
+      "points": [
+        "An **HC-SR04** measures distance and the car brakes in stages at 50, 30 and 15 cm, using **PWM speed control** and dynamic braking through an **L293D** driver.",
+        "A relay switches a **12 V 5/2 solenoid valve** that extends a double-acting cylinder, fed by a 12 V compressor.",
+        "In video tests the bumper deployed fully in **33–67 ms**, with no false triggers."
+      ],
+      "tagline": "Staged braking with a pneumatic safety bumper",
+      "tech": [
+        "Arduino Uno",
+        "HC-SR04",
+        "L293D",
+        "Relay",
+        "5/2 solenoid valve",
+        "Pneumatic cylinder"
+      ],
+      "links": [
+        {
+          "label": "Paper (PDF)",
+          "url": "https://www.ijrdet.com/files/Volume15Issue10/IJRDET_1026_65.pdf"
+        }
+      ],
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Remote Patient Risk Monitoring System",
+      "category": "IoT",
+      "highlight": "IoT · ESP32 + FreeRTOS",
+      "date": "",
+      "role": "",
+      "summary": "A medical IoT system on an ESP32 running FreeRTOS that monitors patient vitals and handles hospital equipment remotely.",
+      "points": [
+        "Splits work across both ESP32 cores with **FreeRTOS** and non-blocking **MQTT**, so sensing keeps running while the network is busy.",
+        "Remote **IV dosage control** and servo-driven bed elevation.",
+        "Offline failsafe that reconnects on its own when the network comes back."
+      ],
+      "tagline": "Remote patient monitoring and equipment control",
+      "tech": [
+        "ESP32",
+        "FreeRTOS",
+        "MQTT",
+        "Adafruit IO",
+        "DS18B20",
+        "PIR sensor",
+        "OLED",
+        "Servo",
+        "C++"
+      ],
+      "links": [],
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Smart Home Automation",
+      "category": "IoT",
+      "highlight": "IoT · Home automation",
+      "date": "Mar 2026",
+      "role": "",
+      "summary": "Switch home appliances from a phone over Bluetooth or WiFi, using relay modules and the Blynk platform.",
+      "points": [],
+      "tagline": "Phone-controlled home appliances",
+      "tech": [
+        "Arduino",
+        "Relay modules",
+        "Blynk",
+        "WiFi",
+        "Bluetooth"
+      ],
+      "links": [],
+      "image": "",
+      "imageAlt": ""
+    }
+  ],
+  "publications": [
+    {
+      "authors": "A. K. Patil, A. Gargote, A. Dhaygude, H. Kolpkar and P. Gawate",
+      "title": "Air Powered Pneumatic Bumper Car with Intelligent Braking",
+      "venue": "International Journal of Recent Development in Engineering and Technology (IJRDET)",
+      "details": "Vol. 15, Issue 10, pp. 466–470, ISSN 2347-6435",
+      "date": "Oct 2026",
+      "url": "https://www.ijrdet.com/files/Volume15Issue10/IJRDET_1026_65.pdf"
+    },
+    {
+      "authors": "",
+      "title": "IoT-Based Smart Home Automation System Using Voice Recognition",
+      "venue": "8th International Symposium on Innovative Global Technology Trends, MIT ADT University, Pune",
+      "details": "Paper presented",
+      "date": "Mar 2026",
+      "url": ""
+    },
+    {
+      "authors": "",
+      "title": "Smart Solar Tracker System",
+      "venue": "International Journal of Creative Research Thoughts (IJCRT)",
+      "details": "",
+      "date": "Oct 2025",
+      "url": ""
+    }
+  ],
+  "recognition": [
+    {
+      "title": "Most Popular Project",
+      "issuer": "AIoT Design Challenge 2026, Electronics For You and DigiKey",
+      "date": "Nov 2026",
+      "kind": "award"
+    },
+    {
+      "title": "Top 50 finalist, selected nationwide",
+      "issuer": "AIoT Design Challenge 2026",
+      "date": "Oct 2026",
+      "kind": "award"
+    },
+    {
+      "title": "Certificate of Merit",
+      "issuer": "MIT ADT Persona Fest 2026",
+      "date": "2026",
+      "kind": "award"
+    },
+    {
+      "title": "Foundations of Project Management",
+      "issuer": "Google",
+      "date": "Mar 2026",
+      "kind": "certification"
+    },
+    {
+      "title": "Embedded Systems, Beginner Level",
+      "issuer": "Government of India",
+      "date": "Feb 2026",
+      "kind": "certification"
+    },
+    {
+      "title": "IoT and Embedded Systems",
+      "issuer": "University of California, Irvine, on Coursera",
+      "date": "Dec 2025",
+      "kind": "certification"
+    }
+  ],
+  "toolkit": [
+    {
+      "group": "Languages",
+      "items": [
+        "C",
+        "C++",
+        "Python"
+      ]
+    },
+    {
+      "group": "Boards",
+      "items": [
+        "Arduino Uno and Nano",
+        "ESP32",
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "group": "Firmware and IoT",
+      "items": [
+        "FreeRTOS",
+        "MQTT",
+        "Blynk",
+        "Adafruit IO"
+      ]
+    },
+    {
+      "group": "PCB and simulation",
+      "items": [
+        "Altium Designer",
+        "Proteus",
+        "Multisim",
+        "MATLAB"
+      ]
+    },
+    {
+      "group": "Software",
+      "items": [
+        "OpenCV",
+        "Git and GitHub",
+        "VS Code",
+        "Arduino IDE",
+        "PySide6 (Qt)"
+      ]
+    },
+    {
+      "group": "Web and AI",
+      "items": [
+        "TypeScript",
+        "Next.js",
+        "three.js",
+        "React Native",
+        "LLM APIs",
+        "AI agents"
+      ]
+    },
+    {
+      "group": "On the bench",
+      "items": [
+        "Soldering",
+        "Debugging",
+        "Closed-loop control",
+        "Computer vision"
+      ]
+    },
+    {
+      "group": "Parts I’ve worked with",
+      "items": [
+        "SG90 servos",
+        "Stepper motors",
+        "HC-SR04",
+        "PIR",
+        "MQ-3",
+        "Laser module",
+        "Relay modules",
+        "L293D",
+        "5/2 solenoid valve",
+        "16×2 LCD"
+      ]
+    }
+  ]
+}

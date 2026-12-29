@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Portfolio admin</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;display=swap">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<p class="booting" id="booting">Loading…</p>
+
+<section class="login" id="login" hidden>
+  <form class="login-card" id="login-form" novalidate>
+    <h1>Portfolio admin</h1>
+    <p class="login-sub">Log in to read messages and edit your site.</p>
+    <label for="pw">Password</label>
+    <input id="pw" name="password" type="password" autocomplete="current-password" required>
+    <button type="submit">Log in</button>
+    <p class="login-msg" role="alert"></p>
+  </form>
+</section>
+
+<div class="shell" id="shell" hidden>
+  <header class="bar">
+    <a class="bar-brand" href="/" target="_blank" rel="noopener">View site</a>
+    <nav class="tabs" aria-label="Admin sections">
+      <a href="#messages" data-tab="messages">Messages <span class="count" id="unread" hidden></span></a>
+      <a href="#content" data-tab="content">Content</a>
+      <a href="#files" data-tab="files">Files</a>
+    </nav>
+    <button class="link-btn" id="logout" type="button">Log out</button>
+  </header>
+
+  <main class="panes">
+    <section class="pane" id="pane-messages" hidden>
+      <div class="pane-head">
+        <h1>Messages</h1>
+        <p class="pane-sub">Everything sent through the contact form on your site.</p>
+      </div>
+      <div id="messages-list"></div>
+    </section>
+
+    <section class="pane pane-content" id="pane-content" hidden>
+      <nav class="sections" id="section-nav" aria-label="Content sections"></nav>
+      <div class="editor" id="editor"></div>
+    </section>
+
+    <section class="pane" id="pane-files" hidden>
+      <div class="pane-head">
+        <h1>Files</h1>
+        <p class="pane-sub">Upload project photos or a new résumé (JPG, PNG, WebP, GIF or PDF, up to 4 MB). Copy a file’s link into any link or photo field.</p>
+      </div>
+      <label class="upload">
+        <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,image/gif,application/pdf">
+        <span>Upload a file</span>
+      </label>
+      <div id="files-list"></div>
+    </section>
+  </main>
+
+  <div class="savebar" id="savebar" hidden>
+    <div class="savebar-in">
+      <p id="save-state">You have unsaved changes.</p>
+      <div class="savebar-actions">
+        <button type="button" class="ghost" id="discard">Discard changes</button>
+        <button type="button" id="save">Save changes</button>
+      </div>
+    </div>
+    <ul class="save-errors" id="save-errors" hidden></ul>
+  </div>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+</div>
+
+<script type="module" src="/admin/admin.js"></script>
+</body>
+</html>
